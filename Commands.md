@@ -60,6 +60,21 @@ Displays a prompt (using an inventory screen) to the nearest player that allows 
 * `codes: string`: The codes to display in the prompt that can be set to the minecart. Codes are separated by pipes, e.g. `Line1|Line2`.
 * `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
 
+**`/gcart speed <speed> [location]`**
+
+Sets the speed multiplier for the nearest minecart at the specified location unconditionally.
+
+* `speed: double`: The speed multiplier as a number between 0.0 and 4.0.
+* `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+
+**`/gcart speedif <query> <speed> [location]`**
+
+Sets the speed multiplier for the nearest minecart at the specified location only if that minecart matches the query.
+
+* `query: query`: The query to match the nearest minecart against.
+* `speed: double`: The speed multiplier as a number between 0.0 and 4.0.
+* `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+
 ## Managing rails and blocks based on minecarts
 
 **`/grail switch <shape> <location>`**
@@ -141,6 +156,8 @@ All commands have matching permission nodes which are granted by default, except
   * `gregorail.cart.set`: Allows the use of only `/gcart set`.
   * `gregorail.cart.clear`: Allows the use of only `/gcart clear`.
   * `gregorail.cart.promptset`: Allows the use of only `/gcart promptset`.
+  * `gregorail.cart.speed`: Allows the use of only `/gcart speed`.
+  * `gregorail.cart.speedif`: Allows the use of only `/gcart speedif`.
 * `gregorail.rail`: Allows the use of all subcommands of `/grail`.
   * `gregorail.rail.switch`: Allows the use of only `/grail switch`.
   * `gregorail.rail.switchif`: Allows the use of only `/grail switch`.
