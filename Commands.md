@@ -4,10 +4,10 @@ At its core, GregoRail uses a range of commands to manage codes for minecarts an
 
 The available commands are divided into several commands: 
 
-* **`/gregorail`** for administration.
-* **`/gcart`** for setting properties of minecarts.
-* **`/grail`** for changing the world state by querying properties of minecarts.
-* **`/glocate`** for debugging purposes.
+* **`/gregorail`** for administration commands.
+* **`/gcart`** for managing properties of minecarts.
+* **`/grail`** for changing the states of rails and block by querying properties of minecarts.
+* **`/glocate`** for locating blocks and carts for debug purposes.
 
 In turn, those commands contain subcommands, which are explained in the following sections.
 
@@ -45,36 +45,66 @@ Removes the display name for the specified minecart code.
 Sets the code for the nearest minecart at the specified location.
 
 * `code: string`: The code to set to the minecart.
-* `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for the nearest minecart can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
 
 **`/gcart remove [location]`**
 
 Removes the code for the nearest minecart at the specified location.
 
-* `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for the nearest minecart can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
 
 **`/gcart promptset <codes> [location]`**
 
 Displays a prompt (using an inventory screen) to the nearest player that allows them to set a code to the nearest minecart at the specified location. When a code is selected from the options, the plugin executes `/gcart set <code> <location>` as if it were executed by that player.
 
 * `codes: string`: The codes to display in the prompt that can be set to the minecart. Codes are separated by pipes, e.g. `Line1|Line2`.
-* `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for the nearest minecart can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
 
-## Managing rail and block states
+## Managing rails and blocks based on minecarts
 
-## Debugging
+**`/grail switch <shape> <location>`**
+
+Changes the shape of the rail block at the specified location unconditionally.
+
+* `shape: string`: A valid [rail shape](https://minecraft.fandom.com/wiki/Rail?so=search#Block_states) for the rail block to change to.
+* `location: location`: The location of the rail block to change. Rails, powered rails, detector rails and activator rails are supported. The range of searching for the nearest block for `@block` and `^block` formats can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+
+**`/grail switchif <query> <shape> <location>`**
+
+Changes the shape of the rail block at the specified location only if a minecart matching the query was found.
+
+* `query: query`: The query to match when searching for minecarts. The search for minecarts will **always initiate at the location of the command sender**, so not at the specified location parameter. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `shape: string`: A valid [rail shape](https://minecraft.fandom.com/wiki/Rail?so=search#Block_states) for the rail block to change to.
+* `location: location`: The location of the rail block to change. Rails, powered rails, detector rails and activator rails are supported. The range of searching for the nearest block for `@block` and `^block` formats and the range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+
+**`/grail block <material> <location>`**
+
+Changes the material of the block at the specified location unconditionally.
+
+* `material: string`: The [ID of a block material](https://minecraftitemids.com/types/material) for the block to change to.
+* `location: location`: The location of the block to change. The range of searching for the nearest block for `@block` and `^block` formats can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+
+**`/grail blockif <query> <material> <location>`**
+
+Changes the material of the block at the specified location only if a minecart matching the query was found.
+
+* `query: query`: The query to match when searching for minecarts. The search for minecarts will **always initiate at the location of the command sender**, so not at the specified location parameter. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `material: string`: The [ID of a block material](https://minecraftitemids.com/types/material) for the block to change to.
+* `location: location`: The location of the block to change. The range of searching for the nearest block for `@block` and `^block` formats can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+
+## Debugging locations
 
 **`/glocate block <location>`**
 
 Locates the nearest block from the specified location. This command is useful for debugging if a `@block` or `^block` location resolves to the correct block.
 
-* `location: location`: The location to use for selecting the nearest block. The range of searching for the nearest block can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `location: location`: The location to use for selecting the nearest block. The range of searching for the nearest block for `@block` and `^block` formats can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
 
 **`/glocate cart <location>`**
 
 Locates the nearest minecart from the specified location. This command is useful for debugging if a `@block` or `^block` location resolves to the correct minecart.
 
-* `location: location`: The location to use for selecting the nearest minecart. The range of searching for the nearest block can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `location: location`: The location to use for selecting the nearest minecart. The range of searching for the nearest block for `@block` and `^block` formats and searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
 
 
 # Location parameters
