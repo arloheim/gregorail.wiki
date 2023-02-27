@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the wiki for **GregoRail**, a Spigot plugin containing powerful railroad management tools for Minecraft!
 
 ## Features
