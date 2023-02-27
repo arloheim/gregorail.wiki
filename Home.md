@@ -2,7 +2,7 @@ Welcome to the wiki for **GregoRail**, a Spigot plugin containing powerful railr
 
 # Features
 
-GregoRail provides useful commands that are meant to be used in a creative world to create a rail-based public transport system. All of the command can be used in command blocks to create your own rail route network that acts accordingly depending on which lines run on the rail. The features of the plugin include:
+GregoRail provides useful [commands](https://github.com/danae/gregorail/wiki/Commands) that are meant to be used in a creative world to create a rail-based public transport system. All of the command can be used in command blocks to create your own rail route network that acts accordingly depending on which lines run on the rail. The features of the plugin include:
 
 * Assign codes to minecarts to identify them in your rail network. You can also define user-friendly aliases/display names for the codes using chat formatting codes, which will be used as names for the minecarts.
 * Change the shape of rails, either unconditionally or dependent of the code of a minecart. Wildcard queries exist to act on multiple codes.
@@ -13,5 +13,5 @@ GregoRail provides useful commands that are meant to be used in a creative world
 # Installation
 
 * Download the [latest release](https://github.com/danae/gregorail/releases) of GregoRail from the GitHub repository and place it in the `plugins/` directory of your Spigot server.
-* Run the server and tweak the configuration in `plugins/GregoRail/config.yml` if necessary. To apply the changes in the configuration, either use the `/gregorail reload` command or restart the server.
-* All set! Now you can use all useful commands and event handlers that GregoRail has to offer.
+* Run the server and [tweak the configuration](https://github.com/danae/gregorail/wiki/Configuration) in `plugins/GregoRail/config.yml` if necessary. To apply the changes in the configuration, either use the `/gregorail reload` command or restart the server.
+* All set! Now you can use all useful [commands](https://github.com/danae/gregorail/wiki/Commands) and event handlers that GregoRail has to offer.
