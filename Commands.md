@@ -109,7 +109,7 @@ Locates the nearest minecart from the specified location. This command is useful
 
 # Location parameters
 
-A location parameter, indicated by the `location` parameter type in the documentation above, usually specifies the location from which to search for a block or minecart. A location parameter can contain spaces and uses the remainder of the parameters, hence why it is always the last parameter of a command.
+A location parameter, indicated by the `location` parameter type in the documentation above, specifies the location of a block to change or from which to search for a block or minecart. A location parameter can contain spaces and uses the remainder of the parameters, hence why it is always the last parameter of a command.
 
 Location parameters can take the following forms:
 
@@ -120,5 +120,16 @@ Location parameters can take the following forms:
 * **`~`**<br>which specifies the location of the command sender. This format is logically equivalent to `~ ~ ~`, but is shorter to write. Commands with optional and omitted locations default to `~` as the location to use.
 
 # Query parameters
+
+A query parameter, indicated by the `query` parameter type in the documentation above, specifies the code or codes of minecarts that match and for which a rail shape or block material should change. If a minecart with a matching code is found in the query range, the change is made, otherwise the block keeps its original state. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+
+Query parameters can take the following formats:
+* **`code`**<br>matches a single code "code" exact, e.g. `IC_10`.
+* **`prefix*`**<br> matches all codes that start with the string "prefix", e.g. `IC*` to match all intercity codes.
+* **`*suffix`**<br> matches all codes that end with the string "suffix", e.g. `*10` to match all codes ending in "10".
+* **`*match*`**<br> matches all codes that contain the string "match", e.g. `*RE*` to match all codes containing "RE".
+* **`code1|code2`**<br>matches one of the alternatives separated by pipes, e.g. `IC_10|IC_11`.
+
+All of the query formats can be combined in a query, e.g. `IC_10|IC_11|RE_*`, matches "IC_10" or "IC_11" exact, or all codes that start with "RE_".
 
 # Permissions
