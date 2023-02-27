@@ -124,12 +124,28 @@ Location parameters can take the following forms:
 A query parameter, indicated by the `query` parameter type in the documentation above, specifies the code or codes of minecarts that match and for which a rail shape or block material should change. If a minecart with a matching code is found in the query range, the change is made, otherwise the block keeps its original state. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
 
 Query parameters can take the following formats:
-* **`code`**<br>matches a single code "code" exact, e.g. `IC_10`.
+* **`code`**<br>matches a single code "code" exact, e.g. `IC10`.
 * **`prefix*`**<br> matches all codes that start with the string "prefix", e.g. `IC*` to match all intercity codes.
 * **`*suffix`**<br> matches all codes that end with the string "suffix", e.g. `*10` to match all codes ending in "10".
 * **`*match*`**<br> matches all codes that contain the string "match", e.g. `*RE*` to match all codes containing "RE".
-* **`code1|code2`**<br>matches one of the alternatives separated by pipes, e.g. `IC_10|IC_11`.
+* **`code1|code2`**<br>matches one of the alternatives separated by pipes, e.g. `IC10|IC11`.
 
-All of the query formats can be combined in a query, e.g. `IC_10|IC_11|RE_*`, matches "IC_10" or "IC_11" exact, or all codes that start with "RE_".
+All of the query formats can be combined in a query, e.g. `IC10|IC11|RE*`, matches "IC10" or "IC11" exact, or all codes that start with "RE".
 
 # Permissions
+
+All commands have matching permission nodes which are granted by default, except the `/gregorail` command, which only has one overarching permission node and is only granted to server operators. The permission nodes are the following:
+
+* `gregorail.admin`: Allows the use of `/gregorail`.
+* `gregorail.cart`: Allows the use of all subcommands of `/gcart`.
+  * `gregorail.cart.set`: Allows the use of only `/gcart set`.
+  * `gregorail.cart.clear`: Allows the use of only `/gcart clear`.
+  * `gregorail.cart.promptset`: Allows the use of only `/gcart promptset`.
+* `gregorail.rail`: Allows the use of all subcommands of `/grail`.
+  * `gregorail.rail.switch`: Allows the use of only `/grail switch`.
+  * `gregorail.rail.switchif`: Allows the use of only `/grail switch`.
+  * `gregorail.rail.block`: Allows the use of only `/grail block`.
+  * `gregorail.rail.blockif`: Allows the use of only `/grail blockif`.
+* `gregorail.locate`: Allows the use of all subcommands of `/glocate`.
+  * `gregorail.locate.block`: Allows the use of only `/glocate block`.
+  * `gregorail.locate.cart`: Allows the use of only `/glocate cart`.
