@@ -1,16 +1,16 @@
 This page hopefully answers common questions you would have about GregoRail and its usage.
 
-## Can you add signs that trigger certain features of the plugin?
+# Can you add signs that trigger certain features of the plugin?
 
 Most likely not soon. The commands in the plugin are primarily designed to use with command bocks in creative worlds, and signs would only add so much to the versatility of command blocks.
 
-## Can you add a command to set the state of powered rails?
+# Can you add a command to set the state of powered rails?
 
 No. Unfortunately manipulating the state of redstone-powered blocks in Spigot is harder than it probably should be. The state of powered rails **can** be changed in code using the [`Powered::setPowered()`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/Powerable.html#setPowered(boolean)) function, but this would cause an invalid state in the Minecraft world if the block isn't actually powered by another block, so Minecraft resets the state change back to a valid state. Using NBT editors is also not possible, because block state is separate from NBT data. Therefore there are no `/grail power` and `/grail powerif` commands present in the plugin.
 
 As an alternative we suggest using commands similar to `/grail block redstone_block <location>` and `/grail blockif <code> redstone_block <location>` to set the block below a powered rail to a redstone block to provide power to the rail.
 
-## Can you add (insert feature)?
+# Can you add (insert feature)?
 
 Probably. Please [create an issue](https://github.com/danae/gregorail/issues) or, if you have some plugin coding experience, make a [pull request](https://github.com/danae/gregorail/pulls). Note that feature requests are judged on a case-by-case basis and are not guaranteed to be implemented immediately or at all.
 
