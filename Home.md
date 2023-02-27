@@ -2,7 +2,9 @@ Welcome to the wiki for **GregoRail**, a Spigot plugin containing powerful railr
 
 # Features
 
-GregoRail provides useful [commands](https://github.com/danae/gregorail/wiki/Commands) that are meant to be used in a creative world to create a rail-based public transport system. All of the command can be used in command blocks to create your own rail route network that acts accordingly depending on which lines run on the rail. The features of the plugin include:
+GregoRail provides useful [commands](https://github.com/danae/gregorail/wiki/Commands) that are meant to be used in a creative world to create a rail-based public transport system. All of the command can be used in command blocks to create your own rail route network that acts accordingly depending on which lines run on the rail. At its core, GregoRail uses a range of commands to manage codes for minecarts and change the world around it based on those codes.
+
+The features of the plugin include:
 
 * Assign codes to minecarts to identify them in your rail network. You can also define user-friendly aliases/display names for the codes using chat formatting codes, which will be used as names for the minecarts.
 * Change the shape of rails, either unconditionally or dependent of the code of a minecart. Wildcard queries exist to act on multiple codes.
