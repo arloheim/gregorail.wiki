@@ -1,0 +1,94 @@
+At its core, GregoRail uses a range of commands to manage codes for minecarts and change the world around it based on those codes. The commands use a custom format for defining locations and querying codes, which are explained below the command overview.
+
+# Commands
+
+The available commands are divided into several commands: 
+
+* **`/gregorail`** for administration.
+* **`/gcart`** for setting properties of minecarts.
+* **`/grail`** for changing the world state by querying properties of minecarts.
+* **`/glocate`** for debugging purposes.
+
+In turn, those commands contain subcommands, which are explained in the following sections.
+
+## Administration
+
+**`/gregorail reload`**
+
+Reloads the configuration of the plugin, located in `plugins/GregoRail/config.yml`.
+
+**`/gregorail version`**
+
+Displays the current instaled version and API version of the plugin.
+
+**`/gregorail code list`**
+
+Lists the currently defined display names for minecart codes.
+
+**`/gregorail code set <code> <name>`**
+
+Sets the display name for the specified minecart code.
+
+* `code: string`: The code to assign the display name to. Codes can only use alphanumeric characters and underscores (`[A-Za-z0-9_]` if you speak regex). 
+* `name: string`: The display name to use for the specified code. This parameter can contain spaces and uses the remainder of the parameters.
+
+**`/gregorail code remove <code>`**
+
+Removes the display name for the specified minecart code.
+
+* `code: string`: The code to remove the display name from.
+
+## Managing minecarts
+
+**`/gcart set <code> [location]`**
+
+Sets the code for the nearest minecart at the specified location.
+
+* `code: string`: The code to set to the minecart.
+* `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for the nearest minecart can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+
+**`/gcart remove [location]`**
+
+Removes the code for the nearest minecart at the specified location.
+
+* `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for the nearest minecart can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+
+**`/gcart promptset <codes> [location]`**
+
+Displays a prompt (using an inventory screen) to the nearest player that allows them to set a code to the nearest minecart at the specified location. When a code is selected from the options, the plugin executes `/gcart set <code> <location>` as if it were executed by that player.
+
+* `codes: string`: The codes to display in the prompt that can be set to the minecart. Codes are separated by pipes, e.g. `Line1|Line2`.
+* `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for the nearest minecart can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+
+## Managing rail and block states
+
+## Debugging
+
+**`/glocate block <location>`**
+
+Locates the nearest block from the specified location. This command is useful for debugging if a `@block` or `^block` location resolves to the correct block.
+
+* `location: location`: The location to use for selecting the nearest block. The range of searching for the nearest block can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+
+**`/glocate cart <location>`**
+
+Locates the nearest minecart from the specified location. This command is useful for debugging if a `@block` or `^block` location resolves to the correct minecart.
+
+* `location: location`: The location to use for selecting the nearest minecart. The range of searching for the nearest block can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+
+
+# Location parameters
+
+A location parameter, indicated by the `location` parameter type in the documentation above, usually specifies the location from which to search for a block or minecart. A location parameter can contain spaces and uses the remainder of the parameters, hence why it is always the last parameter of a command.
+
+Location parameters can take the following forms:
+
+* **`X Y Z`**<br>where `X`, `Y`, and `Z` are absolute world coordinates, e.g. `124 64 -855`.
+* **`~ΔX ~ΔY ~ΔZ`**<br>where `ΔX`, `ΔY`, and `ΔZ` are relative world coordinates using [tilde notation](https://minecraft.fandom.com/wiki/Coordinates#Commands). Relative world coordinates can mix with absolute coordinates, e.g. `~2 64 ~-1`.
+* **`@block`**<br>where `block` is the [ID of a block material](https://minecraftitemids.com/types/material), e.g. `@crimson_hyphae`. The location resolves to the nearest block of this material. The range of searching for the nearest block can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* **`^block`**<br>where `block` is the [ID of a block material](https://minecraftitemids.com/types/material), e.g. `^crimson_hyphae`. The location resolves to **one block above** the nearest block of this material, which is useful for controlling rails that are on top of a particular block. The range of searching for the nearest block can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* **`~`**<br>which specifies the location of the command sender. This format is logically equivalent to `~ ~ ~`, but is shorter to write. Commands with optional and omitted locations default to `~` as the location to use.
+
+# Query parameters
+
+# Permissions
