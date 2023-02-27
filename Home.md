@@ -1,6 +1,6 @@
 Welcome to the wiki for **GregoRail**, a Spigot plugin containing powerful railroad management tools for Minecraft!
 
-## Features
+# Features
 
 GregoRail provides useful commands that are meant to be used in a creative world to create a rail-based public transport system. All of the command can be used in command blocks to create your own rail route network that acts accordingly depending on which lines run on the rail. The features of the plugin include:
 
@@ -10,7 +10,7 @@ GregoRail provides useful commands that are meant to be used in a creative world
 * Change the speed of minecarts using commands, also optionally dependent on the code of a minecart.
 * Automatically kill living entities in a specified range around a player when they are riding a minecart, of which the behaviour can be customized.
 
-## Installation
+# Installation
 
 * Download the [latest release](https://github.com/danae/gregorail/releases) of GregoRail from the GitHub repository and place it in the `plugins/` directory of your Spigot server.
 * Run the server and tweak the configuration in `plugins/GregoRail/config.yml` if necessary. To apply the changes in the configuration, either use the `/gregorail reload` command or restart the server.
