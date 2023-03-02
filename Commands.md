@@ -19,7 +19,7 @@ Reloads the configuration of the plugin, located in `plugins/GregoRail/config.ym
 
 **`/gregorail version`**
 
-Displays the current instaled version and API version of the plugin.
+Displays the current installed version and API version of the plugin.
 
 **`/gregorail code list`**
 
