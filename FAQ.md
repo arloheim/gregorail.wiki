@@ -18,4 +18,4 @@ GregoRail has been developed by a single person in her spare time, and is primar
 
 **Why is the plugin called GregoRail?**
 
-On the [creative world building server of Danae](https://arloheim.nl/wiki/Hoofdpagina) (in Dutch) the company *GregoRail Railroad Innovations* is in charge of developing new techniques of railroad transportation. The plugin has been made as a replacement from using cumbersome `/data merge entity` and `/setblock` commands in command blocks, into a sophisticated solution for routing minecarts on the extensive rail network in the world.
+On the [creative world building server of Danae and her friends](https://arloheim.nl/wiki/Hoofdpagina) (in Dutch) the company *GregoRail Railroad Innovations* is in charge of developing new techniques of railroad transportation. The plugin has been made as a replacement from using cumbersome `/data merge entity` and `/setblock` commands in command blocks, into a sophisticated solution for routing minecarts on the extensive rail network in the world.
