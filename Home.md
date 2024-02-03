@@ -23,6 +23,6 @@ The features of the plugin include:
 
 GregoRail is always open for improvement! Should you encounter a bug while using the plugin or have a feature request, please [create an issue](https://github.com/danae/gregorail/issues) or, if you have some plugin coding experience, make a [pull request](https://github.com/danae/gregorail/pulls). Note that feature requests are judged on a case-by-case basis and are not guaranteed to be implemented immediately or at all.
 
-## License
+# License
 
 GregoRail is licensed under the [GPL 3.0](https://github.com/danae/gregorail/blob/master/LICENSE.txt) license.
