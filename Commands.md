@@ -64,7 +64,7 @@ Displays a prompt (using an inventory screen) to the nearest player that allows 
 
 Sets the speed multiplier for the nearest minecart at the specified location unconditionally.
 
-* `speed: double`: The speed multiplier as a number between 0.0 and 4.0.
+* `speed: float`: The speed multiplier as a number between 0.0 and 4.0.
 * `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
 
 **`/gcart speedif <query> <speed> [location]`**
@@ -72,7 +72,7 @@ Sets the speed multiplier for the nearest minecart at the specified location unc
 Sets the speed multiplier for the nearest minecart at the specified location only if that minecart matches the query.
 
 * `query: query`: The query to match the nearest minecart against.
-* `speed: double`: The speed multiplier as a number between 0.0 and 4.0.
+* `speed: float`: The speed multiplier as a number between 0.0 and 4.0.
 * `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
 
 ## Managing rails and blocks based on minecarts – `/grail`
