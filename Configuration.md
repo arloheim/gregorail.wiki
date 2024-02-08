@@ -23,7 +23,7 @@ butcher:
 ```
 
 
-# General
+# General – `general`
 
 The `general` section defines configuration that applies to the plugin as a whole.
 
@@ -36,7 +36,7 @@ The range of searching for the nearest block for `@block` and `^block` location 
 The range of searching for minecarts, specified in blocks. Minecarts will be searched for in a cuboid with the specified radius around the location of the command.
 
 
-# Code selection prompt
+# Code selection prompt – `cart_prompt`
 
 The `cart-prompt` section provides customization for the promt used by the `/gcart promptset` command.
 
@@ -49,7 +49,7 @@ The title to use in the inventory screen.
 The item material to use for individual code selectors in the inventory screen.
 
 
-# Automatically killing living entities
+# Automatically killing living entities – `butcher`
 
 The `butcher` section provides customization to automatically kill living entities in a specified range around a player when they are riding a minecart.
 
