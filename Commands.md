@@ -11,7 +11,7 @@ The available commands are divided into several commands:
 
 In turn, those commands contain subcommands, which are explained in the following sections.
 
-## Administration
+## Administration – `/gregorail`
 
 **`/gregorail reload`**
 
@@ -38,7 +38,7 @@ Removes the display name for the specified minecart code.
 
 * `code: string`: The code to remove the display name from.
 
-## Managing minecarts
+## Managing minecarts – `/gcart`
 
 **`/gcart set <code> [location]`**
 
@@ -75,7 +75,7 @@ Sets the speed multiplier for the nearest minecart at the specified location onl
 * `speed: double`: The speed multiplier as a number between 0.0 and 4.0.
 * `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
 
-## Managing rails and blocks based on minecarts
+## Managing rails and blocks based on minecarts – `/grail`
 
 **`/grail switch <shape> <location>`**
 
@@ -107,7 +107,7 @@ Changes the material of the block at the specified location only if a minecart m
 * `material: string`: The [ID of a block material](https://minecraftitemids.com/types/material) for the block to change to.
 * `location: location`: The location of the block to change. The range of searching for the nearest block for `@block` and `^block` formats can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
 
-## Debugging locations
+## Debugging locations – `/glocate`
 
 **`/glocate block <location>`**
 
