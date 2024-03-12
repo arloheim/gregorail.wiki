@@ -1,37 +1,5 @@
 The configuration of GregoRail is located at `plugins/GregoRail/config.yml` relative to your server root directory. The following sections list the configurable options of the plugin.
 
-# Default configuration
-
-The default plugin configuration is listed below:
-
-```yaml
-general:
-  block-search-radius: 10
-  cart-search-distance: 10
-  webhooks-enabled: false
-
-webhooks:
-  cart-moved:
-    type: [CART_MOVED]
-    url: "https://www.example.com/webhook/cart_moved"
-  player-entered-cart:
-    type: [CART_ENTERED]
-    url: "https://www.example.com/webhook/cart_entered"
-  
-cart-prompt:
-  title: "Select a code"
-  item-material: MINECART
-  player-search-radius: 5
-  
-butcher:
-  enabled: true
-  radius: 5
-  lightning-bolt-effect: true
-  ignore-entities-of-type: [ALLAY, VILLAGER]
-  ignore-named-entities: true
-  disable-item-drops: true
-```
-
 # Configuration
 
 ## General – `general`
@@ -50,7 +18,6 @@ The range of searching for minecarts, specified in blocks. Minecarts will be sea
 ## Webhooks - `webhooks`
 
 The `webhooks` section defines webhooks that will be executed by commands. Each key in this section is the name of the webhook, and its value is a section to configure the webhook.
-
 
 ### `webhooks.<name>.type`
 
@@ -105,3 +72,36 @@ Set this to `true` to ignore living entities with a custom display name, for exa
 ### `butcher.disable-item-drops`
 
 Set this to `true` to disable default item drops of killed living entities to not spam your creative inventory with redundant items.
+
+
+# Default configuration
+
+The default plugin configuration is listed below:
+
+```yaml
+general:
+  block-search-radius: 10
+  cart-search-distance: 10
+  webhooks-enabled: true
+
+webhooks:
+  cart-moved:
+    type: [CART_MOVED]
+    url: "https://www.example.com/webhook/cart_moved"
+  player-entered-cart:
+    type: [CART_ENTERED]
+    url: "https://www.example.com/webhook/cart_entered"
+  
+cart-prompt:
+  title: "Select a code"
+  item-material: MINECART
+  player-search-radius: 5
+  
+butcher:
+  enabled: true
+  radius: 5
+  lightning-bolt-effect: true
+  ignore-entities-of-type: [ALLAY, VILLAGER]
+  ignore-named-entities: true
+  disable-item-drops: true
+```
