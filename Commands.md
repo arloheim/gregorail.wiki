@@ -78,7 +78,7 @@ Sets the code for the nearest minecart at the specified location unconditionally
 
 ### `/gcart setif <query> <code> [location]`
 
-Sets the code for the nearest minecart at the specified location only if that minecart matches the query. This command has support for multiple conditional branched defined with the `||` separator, e.g. `/gcart setif IC* IC10 || RE* IC11 ~`.
+Sets the code for the nearest minecart at the specified location only if that minecart matches the query. This command has support for multiple conditional branches defined with the `||` separator, e.g. `/gcart setif IC* IC10 || RE* IC11 ~`.
 
 **Parameters**
 * `query: query`: The query to match the nearest minecart against.
@@ -124,7 +124,7 @@ Displays a prompt (using an inventory screen) to the nearest player that allows 
 
 ### `/gcart promptsetif <query> <codes> [location]`
 
-Displays a prompt (using an inventory screen) to the nearest player that allows them to set a code to the nearest minecart at the specified location only if that minecart matches the query. This command has support for multiple conditional branched defined with the `||` separator, e.g. `/gcart promptsetif IC* IC10|IC11 || RE* IC11|RE20 ~`.
+Displays a prompt (using an inventory screen) to the nearest player that allows them to set a code to the nearest minecart at the specified location only if that minecart matches the query. This command has support for multiple conditional branches defined with the `||` separator, e.g. `/gcart promptsetif IC* IC10|IC11 || RE* IC11|RE20 ~`.
 
 **Parameters**
 * `query: query`: The query to match the nearest minecart against.
@@ -148,7 +148,7 @@ Sets the speed multiplier for the nearest minecart at the specified location unc
 
 ### `/gcart speedif <query> <speed> [location]`
 
-Sets the speed multiplier for the nearest minecart at the specified location only if that minecart matches the query. This command has support for multiple conditional branched defined with the `||` separator, e.g. `/gcart speedif IC* 2.5 || RE* 2.0 ~`.
+Sets the speed multiplier for the nearest minecart at the specified location only if that minecart matches the query. This command has support for multiple conditional branches defined with the `||` separator, e.g. `/gcart speedif IC* 2.5 || RE* 2.0 ~`.
 
 **Parameters**
 * `query: query`: The query to match the nearest minecart against.
@@ -176,7 +176,7 @@ Changes the shape of the rail block at the specified location unconditionally.
 
 ### `/grail switchif <query> <shape> <location>`
 
-Changes the shape of the rail block at the specified location only if a minecart matching the query was found. This command has support for multiple conditional branched defined with the `||` separator, e.g. `/grail switchf IC* south_west || * north_south ~`.
+Changes the shape of the rail block at the specified location only if a minecart matching the query was found. This command has support for multiple conditional branches defined with the `||` separator, e.g. `/grail switchf IC* south_west || * north_south ~`.
 
 **Parameters**
 * `query: query`: The query to match when searching for minecarts. The search for minecarts will **always initiate at the location of the command sender**, so not at the specified location parameter.
@@ -200,7 +200,7 @@ Changes the material of the block at the specified location unconditionally.
 
 ### `/grail blockif <query> <material> <location>`
 
-Changes the material of the block at the specified location only if a minecart matching the query was found. This command has support for multiple conditional branched defined with the `||` separator, e.g. `/grail blockif IC* yellow_concrete || * green_concrete ~`.
+Changes the material of the block at the specified location only if a minecart matching the query was found. This command has support for multiple conditional branches defined with the `||` separator, e.g. `/grail blockif IC* yellow_concrete || * green_concrete ~`.
 
 **Parameters**
 * `query: query`: The query to match when searching for minecarts. The search for minecarts will **always initiate at the location of the command sender**, so not at the specified location parameter.
@@ -222,9 +222,9 @@ Plays a sound at the location of the sender unconditionally.
 * `#volume: float`: Override the default volume of `1.0` of the played sound.
 * `#pitch: float`: Override the default pitch of `1.0` of the played sound.
 
-### `/grail soundif <query> <sound> [|| <query> <sound>]* `
+### `/grail soundif <query> <sound>`
 
-Plays a sound at the location of the sender only if a minecart matching the query was found. This command has support for multiple conditional branched defined with the `||` separator, e.g. `/grail soundif IC* minecraft:block.bell.use || * minecraft:block.bell.resonate`.
+Plays a sound at the location of the sender only if a minecart matching the query was found. This command has support for multiple conditional branches defined with the `||` separator, e.g. `/grail soundif IC* minecraft:block.bell.use || * minecraft:block.bell.resonate`.
 
 **Parameters**
 * `query: query`: The query to match when searching for minecarts. The search for minecarts will **always initiate at the location of the command sender**, so not at the specified location parameter.
@@ -297,7 +297,7 @@ Branches are defined by spearating a pair of query and value with a `||` separat
 
 This command will set the rail shape of a rail on top of red concrete to `south_west` if the code of the nearest minecart matches `IC10` exact, or to `south_east` if the code starts with `RE`, or to `east_west` otherwise. The `*` query acts as a catch-all in this case; if there is no query that matches the code of the nearest minecart, nothing is changed.
 
-If you're familiar with coding, such a command can be best vieuwed as the following pseudocode:
+If you're familiar with coding, such a command can be best viewed as the following pseudocode:
 
 ```
 if code matches "IC10" then
