@@ -1,4 +1,4 @@
-Welcome to the wiki for **GregoRail**, a Spigot plugin containing powerful railroad management tools. Requires Spigot **1.20**, tested on **1.20.1, 1.20.2, 1.20.4, and 1.21**.
+Welcome to the wiki for **GregoRail**, a Spigot plugin containing powerful railroad management tools. Requires Spigot **1.20**, tested on **1.20.1, 1.20.2, 1.20.4 and 1.21**.
 
 # Features
 
