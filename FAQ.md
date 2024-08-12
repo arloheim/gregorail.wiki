@@ -12,10 +12,10 @@ As an alternative we suggest using commands similar to `/grail block redstone_bl
 
 ### Can you add (insert feature)?
 
-Probably. Please [create an issue](https://github.com/danae/gregorail/issues) or, if you have some plugin coding experience, make a [pull request](https://github.com/danae/gregorail/pulls). Note that feature requests are judged on a case-by-case basis and are not guaranteed to be implemented immediately or at all.
+Probably. Please [create an issue](https://github.com/arloheim/gregorail/issues) or, if you have some plugin coding experience, make a [pull request](https://github.com/arloheim/gregorail/pulls). Note that feature requests are judged on a case-by-case basis and are not guaranteed to be implemented immediately or at all.
 
 GregoRail has been developed by a single person in her spare time, and is primarily used on her own server, so generally only features that either are small and easy, or benefit from use on bigger rail networks will be implemented. If you want to make sure your feature will get added more likely, consider making a pull request with your own feature code.
 
 ### Why is the plugin called GregoRail?
 
-On the [creative world building server of Danae and her friends](https://arloheim.nl/wiki/Hoofdpagina) (in Dutch) the company *GregoRail Railroad Innovations* is in charge of developing new techniques of railroad transportation. The plugin has been made as a replacement from using cumbersome `/data merge entity` and `/setblock` commands in command blocks, into a sophisticated solution for routing minecarts on the extensive rail network in the world.
+On the [Arloheim creative world building server](https://arloheim.nl/wiki/Hoofdpagina) (in Dutch) the company *GregoRail Railroad Innovations* is in charge of developing new techniques of railroad transportation. The plugin has been made as a replacement from using cumbersome `/data merge entity` and `/setblock` commands in command blocks, into a sophisticated solution for routing minecarts on the extensive rail network in the world.
