@@ -273,7 +273,7 @@ Location parameters can take the following forms:
 
 # Query parameters
 
-A query parameter, indicated by the `query` parameter type in the documentation above, specifies the code or codes of minecarts that match and for which a rail shape or block material should change. If a minecart with a matching code is found in the query range, the change is made, otherwise the block keeps its original state. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+A query parameter, indicated by the `query` parameter type in the documentation above, specifies the code or codes of minecarts that match and for which a rail shape or block material should change. If a minecart with a matching code is found in the query range, the change is made, otherwise the block keeps its original state. The range of searching for minecarts can be configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 Query parameters can take the following formats:
 * **`code`**<br>matches a single code "code" exact, e.g. `IC10`.
