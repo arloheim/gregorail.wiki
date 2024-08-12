@@ -74,7 +74,7 @@ Sets the code for the nearest minecart at the specified location unconditionally
 * `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. 
 
 **Properties**
-* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 ### `/gcart setif <query> <code> [location]`
 
@@ -86,8 +86,8 @@ Sets the code for the nearest minecart at the specified location only if that mi
 * `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. 
 
 **Properties**
-* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
-* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
+* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 ### `/gcart clear [location]`
 
@@ -97,7 +97,7 @@ Clears the code for the nearest minecart at the specified location unconditional
 * `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command.
 
 **Properties**
-* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 ### `/gcart clearif <query> [location]`
 
@@ -108,8 +108,8 @@ Clears the code for the nearest minecart at the specified location only if that 
 * `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command.
 
 **Properties**
-* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
-* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
+* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 ### `/gcart promptset <codes> [location]`
 
@@ -120,7 +120,7 @@ Displays a prompt (using an inventory screen) to the nearest player that allows 
 * `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. 
 
 **Properties**
-* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 ### `/gcart promptsetif <query> <codes> [location]`
 
@@ -132,8 +132,8 @@ Displays a prompt (using an inventory screen) to the nearest player that allows 
 * `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. 
 
 **Properties**
-* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
-* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
+* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 ### `/gcart speed <speed> [location]`
 
@@ -144,7 +144,7 @@ Sets the speed multiplier for the nearest minecart at the specified location unc
 * `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. 
 
 **Properties**
-* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 ### `/gcart speedif <query> <speed> [location]`
 
@@ -156,8 +156,8 @@ Sets the speed multiplier for the nearest minecart at the specified location onl
 * `location: location` (optional): The location to use for selecting the nearest minecart. When omitted, the location of the command sender will be used. When the sender is a player riding a minecart, that minecart will be used in the command. 
 
 **Properties**
-* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
-* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
+* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 ## Managing rails and blocks based on minecarts – `/grail`
 
@@ -172,7 +172,7 @@ Changes the shape of the rail block at the specified location unconditionally.
 * `location: location`: The location of the rail block to change. Rails, powered rails, detector rails and activator rails are supported.
 
 **Properties**
-* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 ### `/grail switchif <query> <shape> <location>`
 
@@ -184,8 +184,8 @@ Changes the shape of the rail block at the specified location only if a minecart
 * `location: location`: The location of the rail block to change. Rails, powered rails, detector rails and activator rails are supported.
 
 **Properties**
-* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
-* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
+* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 ### `/grail block <material> <location>`
 
@@ -196,7 +196,7 @@ Changes the material of the block at the specified location unconditionally.
 * `location: location`: The location of the block to change.
 
 **Properties**
-* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 ### `/grail blockif <query> <material> <location>`
 
@@ -208,8 +208,8 @@ Changes the material of the block at the specified location only if a minecart m
 * `location: location`: The location of the block to change.
 
 **Properties**
-* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
-* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
+* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 ### `/grail sound <sound>`
 
@@ -231,7 +231,7 @@ Plays a sound at the location of the sender only if a minecart matching the quer
 * `sound: string`: The [ID of a sound](https://www.digminecraft.com/lists/sound_list_pc.php) to play.
 
 **Properties**
-* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 * `#volume: float`: Override the default volume of `1.0` of the played sound.
 * `#pitch: float`: Override the default pitch of `1.0` of the played sound.
 
@@ -246,7 +246,7 @@ Locates the nearest block from the specified location. This command is useful fo
 * `location: location`: The location to use for selecting the nearest block.
 
 **Properties**
-* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 ### `/glocate cart <location>`
 
@@ -255,8 +255,8 @@ Locates the nearest minecart from the specified location. This command is useful
 * `location: location`: The location to use for selecting the nearest minecart.
 
 **Properties**
-* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
-* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* `#radius: int`: Override the default range of searching for the nearest block for `@block` and `^block` formats, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
+* `#distance: int`: Override the default range of searching for minecarts, as configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 
 
 # Location parameters
@@ -267,8 +267,8 @@ Location parameters can take the following forms:
 
 * **`X Y Z`**<br>where `X`, `Y`, and `Z` are absolute world coordinates, e.g. `124 64 -855`.
 * **`~ΔX ~ΔY ~ΔZ`**<br>where `ΔX`, `ΔY`, and `ΔZ` are relative world coordinates using [tilde notation](https://minecraft.fandom.com/wiki/Coordinates#Commands). Relative world coordinates can mix with absolute coordinates, e.g. `~2 64 ~-1`.
-* **`@block`**<br>where `block` is the [ID of a block material](https://minecraftitemids.com/types/material), e.g. `@crimson_hyphae`. The location resolves to the nearest block of this material. The range of searching for the nearest block can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
-* **`^block`**<br>where `block` is the [ID of a block material](https://minecraftitemids.com/types/material), e.g. `^crimson_hyphae`. The location resolves to **one block above** the nearest block of this material, which is useful for controlling rails that are on top of a particular block. The range of searching for the nearest block can be configured in the [plugin configuration](https://github.com/danae/gregorail/wiki/Configuration).
+* **`@block`**<br>where `block` is the [ID of a block material](https://minecraftitemids.com/types/material), e.g. `@crimson_hyphae`. The location resolves to the nearest block of this material. The range of searching for the nearest block can be configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
+* **`^block`**<br>where `block` is the [ID of a block material](https://minecraftitemids.com/types/material), e.g. `^crimson_hyphae`. The location resolves to **one block above** the nearest block of this material, which is useful for controlling rails that are on top of a particular block. The range of searching for the nearest block can be configured in the [plugin configuration](https://github.com/arloheim/gregorail/wiki/Configuration).
 * **`~`**<br>which specifies the location of the command sender. This format is logically equivalent to `~ ~ ~`, but is shorter to write. Commands with optional and omitted locations default to `~` as the location to use.
 
 # Query parameters
