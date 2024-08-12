@@ -63,7 +63,7 @@ Set this to `true` to spawn an aesthetically pleasing lightning bolt effect when
 
 ### `butcher.ignore-entities-of-type`
 
-A list of [living entity types](https://minecraft.fandom.com/wiki/Entity_format#Mobs) to ignore when killing living entities; the entities of these types will stay alive.
+A list of [mob types](https://minecraft.fandom.com/wiki/Entity_format#Mobs) to ignore when killing living entities; the entities of these types will stay alive.
 
 ### `butcher.ignore-named-entities`
 
