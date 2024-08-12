@@ -15,7 +15,7 @@ The features of the plugin include:
 
 # Installation
 
-* Download the [latest release](https://github.com/danae/arloheim/releases) of GregoRail from the GitHub repository and place it in the `plugins/` directory of your Spigot server. No additional plugns are required to run GregoRail, but this is subject to change if future features require advanced code to be implemented.
+* Download the [latest release](https://github.com/arloheim/gregorail/releases) of GregoRail from the GitHub repository and place it in the `plugins/` directory of your Spigot server. No additional plugns are required to run GregoRail, but this is subject to change if future features require advanced code to be implemented.
 * Run the server and [tweak the configuration](https://github.com/arloheim/gregorail/wiki/Configuration) in `plugins/GregoRail/config.yml` if necessary. To apply the changes in the configuration, either use the `/gregorail reload` command or restart the server.
 * All set! Now you can use all useful [commands](https://github.com/arloheim/gregorail/wiki/Commands) and event handlers that GregoRail has to offer.
 
